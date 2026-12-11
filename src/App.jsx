@@ -229,14 +229,10 @@ export default function App() {
             </div>
             <div>
               <p>
-                I’m Hamad. I build websites and products that feel considered:
-                company presence for OMNIQ, marketplace experiments, agriculture
-                tools, and day-to-day utilities.
+              I'm a technology enthusiast and developer passionate about building innovative digital solutions. I work across software development, data analytics and data protection, combining technology and creativity to solve real-world problems and create meaningful digital experiences.
               </p>
               <p>
-                Development is social — commits, reviews, deploys, and the graph
-                of people around a product. The constellation behind this page
-                is that idea: nodes talking to nodes.
+              My interests extend beyond writing code to understanding how technology can improve the way people and organisations work. I enjoy exploring new technologies, tackling challenging problems and continuously developing my skills. My goal is to create practical, user-focused solutions that make a lasting impact.
               </p>
               <div className="chips">
                 <span className="chip">TypeScript</span>
@@ -244,6 +240,9 @@ export default function App() {
                 <span className="chip">Python</span>
                 <span className="chip">Product UI</span>
                 <span className="chip">Company sites</span>
+                <span className="chip">Mobile Development</span>
+                <span className="chip">Data Analytics</span>
+                <span className="chip">Data Protection</span>
               </div>
             </div>
           </div>
