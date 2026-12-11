@@ -137,7 +137,7 @@ export default function App() {
               </p>
               <h1>
                 {PROFILE.name}
-                <br />
+                
                 <em>{PROFILE.lastName}</em>
               </h1>
               <p className="hero-copy">{PROFILE.tagline}</p>
@@ -260,8 +260,7 @@ export default function App() {
                 next thing.
               </h2>
               <p className="hero-copy">
-                A short note is enough. Socials below are the usual developer
-                channels.
+                Reach out to me for collaboration opportunities, questions or just to say hi!
               </p>
             </div>
             <div className="social-graph">
