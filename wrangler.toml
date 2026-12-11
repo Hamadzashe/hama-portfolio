@@ -1,0 +1,10 @@
+name = "hama-port"
+compatibility_date = "2025-12-11"
+
+[assets]
+directory = "./dist"
+not_found_handling = "single-page-application"
+
+[[routes]]
+pattern = "hamadzashe.omniq.co.zw"
+custom_domain = true
