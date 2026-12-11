@@ -1,4 +1,5 @@
-name = "hama-port"
+
+name = "hama-portfolio"
 compatibility_date = "2025-12-11"
 
 [assets]
